@@ -74,6 +74,7 @@ https://agcaw.com
 Please send us your project details, requirements or photographs.
 
 *AWAN GENERAL CONTRACTING & ALUMINIUM WORKS*
+اعوان للمقاولات العامة والأعمال الالمنيوم - شركة الشخص الواحد - ذ. م. م
 Professional Architectural Aluminium Solutions.
 
 Thank you for choosing AWAN! 🤝`;
