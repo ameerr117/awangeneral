@@ -9,7 +9,7 @@ import {
 import NavBar from "./Components/NavBar/NavBar";
 import Timer from "./Components/Timer/Timer";
 import Footer from "./Components/Footer/Footer";
-
+import SEO from "./SEO";
 
 // Home Components
 import Hero1 from "./Components/Hero1/Hero1";
@@ -28,7 +28,7 @@ import BlogDetail from "./Components/BlogDetail/BlogDetail";
 import Element from "./Components/Element/Element";
 import Contact from "./Components/Contact/Contact";
 
-// MACHINERY IMPORT
+// Machinery
 import Machinery from "./Components/Machinery/Machinery";
 
 // Product Pages
@@ -46,6 +46,10 @@ import Iron from "./Components/Iron/Iron";
 const App = () => {
   return (
     <Router>
+
+      {/* SEO FOR ALL PAGES */}
+      <SEO />
+
       <div className="app">
 
         <Timer />
@@ -269,6 +273,7 @@ const App = () => {
           />
 
         </Routes>
+
       </div>
     </Router>
   );
